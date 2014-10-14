@@ -2,7 +2,7 @@ To improve Stagehand, it uses Google Analytics to measure aggregated and anonymo
 
 When Stagehand starts, it checks to see if there is a new version. This _update ping_ includes an anonymous client id, the operating system, and the Dart version number.
 
-On first run, Stagehand prompts to ask the user to _opt-in_ to measuring additional analytics data.
+On first run, Stagehand prompts to ask the user to _opt-in_ to measuring additional analytics data:
 
 ```
 [?] May stagehand anonymously report usage statistics to improve the tool over time? (Y/n) 
