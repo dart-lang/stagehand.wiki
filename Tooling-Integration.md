@@ -1,6 +1,4 @@
-Stagehand is meant to be used by users, but also to be driven by existing tooling. Here's one way of doing that:
-
-From your Dart plugin into Eclipse/IntelliJ/...:
+Stagehand is meant to be used by users, but also to be driven by existing tooling. Here's one way of doing that. From your Dart plugin into Eclipse/IntelliJ/...:
 
 ### To install stagehand
 `pub global activate stagehand`
