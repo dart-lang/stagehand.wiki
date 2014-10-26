@@ -4,7 +4,9 @@ Stagehand is meant to be used by users, but also to be driven by existing toolin
 `pub global activate stagehand`
 
 ### To see if it's already installed:
-`pub global list`, and do a string search for `stagehand`.
+`pub global list`
+
+and do a string search for `stagehand`.
 
 ### To get the list of available projects:
 `pub global run stagehand --machine`
@@ -19,4 +21,4 @@ This will dump the list of available to projects to stdout as json
 ### To create a new package:
 `pub global run stagehand webapp`
 
-This should be run from the destination project directory.
+Note: this should be run from the destination project directory.
