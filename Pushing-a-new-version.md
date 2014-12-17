@@ -1,6 +1,5 @@
 When pushing a new version:
 
-- run `grind update-gh-pages`
 - rev the version in the pubspec.yaml file
 - rev the corresponding version in lib/src/cli_app.dart
 - make sure the changelog.md file is up-to-date
