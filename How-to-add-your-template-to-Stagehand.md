@@ -21,8 +21,8 @@
     name: {{projectName}}
     version: 0.0.1
     description: A sample command-line application.
-    #author: {{author}} <email@example.com>
-    #homepage: https://www.example.com
+    author: {{author}} <email@example.com>
+    homepage: https://www.example.com
 # Run the Grind.build() to compress your template into the generator
 * From within your stagehand directory
     dart tool/grind.dart build
