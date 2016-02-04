@@ -15,3 +15,10 @@ We generate the website from the metadata,
 using grind to rebuild it and copy it over to the gh-pages branch,
 where its served from:
 `grind update-gh-pages`.
+
+A note about version numbers:
+
+* Increment/add +X (0.2.6+X) for minor bug fixes and updates.
+* Increment the 3rd number (0.2.X) for something new and fresh — a major change to a sample, or a refresh of all the samples.
+* Increment the 2nd number (0.X.0) for a major or incompatible tooling API change. This should be rare. An example would be if we added the ability to get plugins.
+* It's a little strange that it's all < 1.0.0, but oh well.
