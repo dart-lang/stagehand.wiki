@@ -7,5 +7,5 @@ When pushing a new version:
 - commit
 - create a new github release (https://github.com/google/stagehand/releases)
 - push to pub
-- update the stagehand.io docs (`grind update-gh-pages`)
+- update the http://stagehand.pub/ docs (`grind update-gh-pages`)
 - possibly, rev the version to the next highest number, with the `-dev` suffix
