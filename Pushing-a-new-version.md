@@ -1,9 +1,9 @@
 When pushing a new version:
 
-- Ensure README is up to date (are all the templates listed?).
-- Rev the version in the pubspec.yaml file.
-- Rev the corresponding version in lib/src/cli_app.dart.
-- Make sure the changelog.md file is up-to-date.
+- Ensure `README.md` is up to date (are all the templates listed?).
+- Rev the version in `pubspec.yaml`.
+- Rev the corresponding version in `lib/src/cli_app.dart`.
+- Make sure `CHANGELOG.md` is up-to-date.
 - Commit.
 - Sync locally: `git branch master; git pull`
 - Push to pub (`pub publish`; Devon or Seth can grant permission).
