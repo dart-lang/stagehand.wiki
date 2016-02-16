@@ -4,10 +4,10 @@
     cd stagehand
 
 # Set this copy of Stagehand to be the default
-* Deactivate your usual stagehand, if any, to avoid confusion
-    pub global deactivate stagehand
-* Activate your clone of stagehand
-    pub global activate --source path ...my_dir/stagehand
+* Deactivate your usual stagehand, if any, to avoid confusion:<br>
+    `pub global deactivate stagehand`
+* Activate your clone of stagehand:<br>
+    `pub global activate --source path ~/my_dir/stagehand`
 
 # Create your generator and _data files
 * Copy and rename the files most like your app in lib/generators, (e.g. web_polymer for a web app)
