@@ -8,10 +8,12 @@ First, some **housekeeping**:
 
 Then get the **files ready** to commit:
 
-* Get the files. (git pr 123)
+* Get the files.<br>
+  `git pr 123`
 * Regen, just in case.
   (Travis does CI, but nothing makes sure that
-  the generated files are the same as the checked-in files.)
+  the generated files are the same as the checked-in files.)<br>
+  `dart tool/grind.dart build`
 * Update [CHANGELOG.md](https://github.com/google/stagehand/blob/master/CHANGELOG.md)
   if they didn't already.
   (Start an `## unreleased` section at the top for
