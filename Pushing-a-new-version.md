@@ -4,8 +4,8 @@ When pushing a new version:
 - Rev the version in `pubspec.yaml`.
 - Rev the corresponding version in `lib/src/cli_app.dart`.
 - Make sure `CHANGELOG.md` is up-to-date.
-- Commit.
-- Sync locally: `git branch master; git pull`
+- Commit to github.
+- Sync locally: `git checkout master; git pull`
 - Push to pub (`pub publish`; Devon or Seth can grant permission).
 - Create a new GitHub release.
   - Go to https://github.com/google/stagehand/releases.
