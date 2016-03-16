@@ -28,8 +28,8 @@
     homepage: https://www.example.com
 
 # Run the Grind.build() to compress your template into the generator
-* From within your stagehand directory
-    dart tool/grind.dart build
+* From within your stagehand directory:<br>
+    `dart tool/grind.dart build`
 
 # Create an app from your new template
     mkdir ../my_new_app
@@ -43,5 +43,5 @@
 * See instructions [here](https://hub.github.com/) in the "As a contributor to open-source" section
 
 # When it works and your pull request is accepted, reset stagehand
-    pub global deactivate --source path my_dir/stagehand
+    pub global deactivate stagehand
     pub global activate stagehand
