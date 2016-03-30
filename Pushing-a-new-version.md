@@ -18,7 +18,7 @@ If you added/removed a template or a template's name changed,
 **update the website** (http://stagehand.pub).
 We generate the website from the metadata,
 using grind to rebuild it and copy it over to the gh-pages branch,
-where its served from:
+where it's served from:
 
 ```
 dart tool/grind.dart update-gh-pages
