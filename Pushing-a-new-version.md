@@ -19,6 +19,9 @@ If you added/removed a template or a template's name changed,
 We generate the website from the metadata,
 using grind to rebuild it and copy it over to the gh-pages branch,
 where its served from:
-`grind update-gh-pages`.
+
+```
+dart tool/grind.dart update-gh-pages
+```
 
 Version note: This package has been stable since 0.2.0. The 1.0.0 version is compatible with 0.2.0.
