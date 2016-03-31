@@ -16,12 +16,17 @@ When pushing a new version:
 
 If you added/removed a template or a template's name changed,
 **update the website** (http://stagehand.pub).
-We generate the website from the metadata,
-using grind to rebuild it and copy it over to the gh-pages branch,
-where it's served from:
+We generate the website from the metadata;
+text edits go in [site/index.html](https://github.com/google/stagehand/blob/master/site/index.html).
+
+After you've edited the website content, use grind to build the site (while in a **non**-gh-pages branch) and put it in your gh-pages branch:
 
 ```
+git checkout master
 dart tool/grind.dart update-gh-pages
 ```
+
+After grind finishes, push your `gh-pages` branch to GitHub's `gh-pages` branch.
+http://stagehand.pub should update within seconds.
 
 Version note: This package has been stable since 0.2.0. The 1.0.0 version is compatible with 0.2.0.
