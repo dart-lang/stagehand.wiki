@@ -7,6 +7,8 @@ git pull
 git checkout -b angular-b15
 ```
 
+1. `pub update`
+
 1. Go to the template's directory, and make the change:
 
    ```
