@@ -27,6 +27,10 @@
     author: {{author}} <email@example.com>
     homepage: https://www.example.com
 
+# Add your template to lib/stagehand.dart
+
+Import its main generator file, and add an instance of its generator to the `generators` list.
+
 # Run the Grind.build() to compress your template into the generator
 * From within your stagehand directory:<br>
     `dart tool/grind.dart build`
