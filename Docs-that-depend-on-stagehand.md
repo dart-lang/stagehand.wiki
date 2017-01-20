@@ -13,7 +13,7 @@ The following pages contain code/screenshots/descriptions that might need update
 | package-simple         | _None_         |
 | server-shelf           | _None_         |
 | web-angular-quickstart | https://webdev.dartlang.org/codelabs/ng2/1-skeleton<br>https://webdev.dartlang.org/angular/guide/setup |
-| web-angular            | https://webdev.dartlang.org/guides/get-started<br>[Matan's Medium post](https://medium.com/@matanlurey/lazy-loading-with-angular-dart-14f58004f988) (already out of sync as of January 19, 2017) |
+| web-angular            | https://webdev.dartlang.org/guides/get-started<br>[Matan's Medium post](https://medium.com/@matanlurey/lazy-loading-with-angular-dart-14f58004f988) (already out of sync as of 1/19/2017) |
 | web-simple             | https://www.dartlang.org/tutorials/libraries/shared-pkgs |
 
 Note: In Stagehand 1.0.14, Console Application -> Simple Console Application.
@@ -26,7 +26,7 @@ These templates either show the New Project screen or otherwise depend on one of
 * https://webdev.dartlang.org/codelabs/ng2/1-skeleton
 * https://webdev.dartlang.org/angular/guide/setup
 * https://webdev.dartlang.org/guides/get-started
-* https://www.dartlang.org/guides/libraries/useful-libraries (see https://github.com/dart-lang/site-www/issues/219)
+* https://www.dartlang.org/guides/libraries/useful-libraries (see [issue 219](https://github.com/dart-lang/site-www/issues/219))
 * http://stagehand.pub/
 * https://github.com/google/stagehand/blob/master/README.md (publishing it updates
   https://pub.dartlang.org/packages/stagehand).
