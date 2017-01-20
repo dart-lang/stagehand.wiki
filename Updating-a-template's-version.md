@@ -16,6 +16,9 @@ cd templates/web-angular/
 vim pubspec.yaml
 ```
 
+1. Check which pages might be affected by your change,
+and notify the authors. See [Docs that depend on stagehand](/google/stagehand/wiki/Docs-that-depend-on-stagehand).
+
 1. From the root directory of your stagehand repo, compress your template into the generator:
 
    ```
