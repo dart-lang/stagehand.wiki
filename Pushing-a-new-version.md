@@ -14,8 +14,12 @@ When pushing a new version:
   - Optionally, describe the release (but we usually don't; that's what the changelog is for).
   - Click **Publish release**.
 
+If any templates have changed, notify the authors of
+[pages that depend on templates](https://github.com/google/stagehand/wiki/Docs-that-depend-on-stagehand).
+
 If you added/removed a template or a template's name changed,
-**update the website** (http://stagehand.pub).
+**update the website** (http://stagehand.pub) and notify authors of 
+[other pages that depend on the list of templates](https://github.com/google/stagehand/wiki/Docs-that-depend-on-stagehand#pages-that-depend-on-the-list-of-templates).
 We generate the website from the metadata;
 text edits go in [site/index.html](https://github.com/google/stagehand/blob/master/site/index.html).
 
