@@ -26,9 +26,7 @@ These templates either show the New Project screen or otherwise depend on one of
 * https://webdev.dartlang.org/codelabs/ng2/1-skeleton
 * https://webdev.dartlang.org/angular/guide/setup
 * https://webdev.dartlang.org/guides/get-started
-* https://www.dartlang.org/guides/libraries/useful-libraries
+* https://www.dartlang.org/guides/libraries/useful-libraries (see https://github.com/dart-lang/site-www/issues/219)
 * http://stagehand.pub/
 * https://github.com/google/stagehand/blob/master/README.md (publishing it updates
   https://pub.dartlang.org/packages/stagehand).
-
-TODO: update/remove/genericize list of templates in https://www.dartlang.org/guides/libraries/useful-libraries.
