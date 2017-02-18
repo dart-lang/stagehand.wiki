@@ -12,11 +12,12 @@ The following pages contain code/screenshots/descriptions that might need update
 | console-simple         | https://www.dartlang.org/tutorials/dart-vm/get-started ? |
 | package-simple         | _None_         |
 | server-shelf           | _None_         |
-| web-angular-quickstart | https://webdev.dartlang.org/codelabs/ng2/1-skeleton<br>https://webdev.dartlang.org/angular/guide/setup |
+| web-angular-simple | https://webdev.dartlang.org/codelabs/ng2/1-skeleton<br>https://webdev.dartlang.org/angular/guide/setup<br>https://webdev.dartlang.org/angular/tutorial/toh-pt0 |
 | web-angular            | https://webdev.dartlang.org/guides/get-started<br>[Matan's Medium post](https://medium.com/@matanlurey/lazy-loading-with-angular-dart-14f58004f988) (already out of sync as of 1/19/2017) |
 | web-simple             | https://www.dartlang.org/tutorials/libraries/shared-pkgs |
 
 Note: In Stagehand 1.0.14, Console Application -> Simple Console Application.
+In Stagehand 1.0.21, web-angular-quickstart -> web-angular-simple, and Angular QuickStart Example -> Simple Angular Example.
 
 
 ## Pages that depend on the list of templates
