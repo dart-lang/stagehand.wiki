@@ -5,6 +5,20 @@ Before we can use your code, you must sign the [Google Individual Contributor Li
 
 Before you start working on a larger contribution, you should get in touch with us first through the issue tracker with your idea so that we can help out and possibly guide you. Coordinating up front makes it much easier to avoid frustration later on.
 
+### Compress templates
+
+If you make changes to template files ensure that you recompress the template by running:
+```
+dart tool/grind.dart build
+```
+
+### Run tests
+
+```
+pub run test
+dart test/validate_templates.dart
+```
+
 ### Code reviews
 All submissions, including submissions by project members, require review. We use Github pull requests for this purpose.
 
