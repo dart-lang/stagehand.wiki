@@ -11,7 +11,7 @@ When pushing a new version:
   - Go to https://github.com/google/stagehand/releases.
   - Click **Draft a new release**.
   - Set both the tag version and the release title to v1.X.Y (where 1.X.Y is the new version #).
-  - Optionally, describe the release (but we usually don't; that's what the changelog is for).
+  - Describe the release (just copy from [CHANGELOG.md](https://raw.githubusercontent.com/google/stagehand/master/CHANGELOG.md)).
   - Click **Publish release**.
 
 If any templates have changed, notify the authors of
