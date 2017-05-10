@@ -14,8 +14,14 @@ When pushing a new version:
   - Describe the release (just copy from [CHANGELOG.md](https://raw.githubusercontent.com/google/stagehand/master/CHANGELOG.md)).
   - Click **Publish release**.
 
+**Version note:** This package has been stable since 0.2.0. The 1.0.0 version is compatible with 0.2.0.
+
+## Notify authors
+
 If any templates have changed, notify the authors of
 [pages that depend on templates](https://github.com/google/stagehand/wiki/Docs-that-depend-on-stagehand).
+
+## Update the website
 
 If you added/removed a template or a template's name changed,
 **update the website** (http://stagehand.pub) and notify authors of 
@@ -33,4 +39,7 @@ dart tool/grind.dart update-gh-pages
 After grind finishes, push your `gh-pages` branch to GitHub's `gh-pages` branch.
 http://stagehand.pub should update within seconds.
 
-Version note: This package has been stable since 0.2.0. The 1.0.0 version is compatible with 0.2.0.
+```
+git checkout gh-pages
+git push origin gh-pages
+```
