@@ -18,6 +18,10 @@ For example, for web-angular:
 
 The console should show setup and execution instructions. Try them out.
 
+# Reset stagehand
+
+    pub global deactivate stagehand
+    pub global activate stagehand
 
 # Troubleshooting
 
