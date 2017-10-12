@@ -1,3 +1,8 @@
+Here's the process for adding templates. 
+
+# Check with us before you start
+We try not to have too many templates. If we add one, we might want to delete one.
+
 # Get Stagehand
     cd my_dir
     git clone https://github.com/google/stagehand.git
@@ -11,10 +16,6 @@
 
 # Create a directory for your app in /templates, add your files there
 * Remove all /packages entries
-* Add a copyright notice as a comment near the top of every dart or html file
-
-      Copyright (c) {{year}}, {{author}}. All rights reserved. Use of this source code is governed by a BSD-style license that can be found in the LICENSE file.
-
 * Replace all instances of your project’s name with {{projectName}}
 * Update pubspec.yaml with entries like:
 
