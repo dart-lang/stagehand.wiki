@@ -23,7 +23,7 @@ and notify the authors. See [Docs that depend on stagehand](/google/stagehand/wi
 
    ```
    cd ../..
-   dart tool/grind.dart build
+   pub run build_runner build
    ```
 
 1. Test your change:
