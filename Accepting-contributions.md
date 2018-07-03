@@ -13,7 +13,7 @@ Then get the **files ready** to commit:
 * Regen, just in case.
   (Travis does CI, but nothing makes sure that
   the generated files are the same as the checked-in files.)<br>
-  `dart tool/grind.dart build`
+  `pub run build_runner build `
 * Update [CHANGELOG.md](https://github.com/google/stagehand/blob/master/CHANGELOG.md)
   if they didn't already.
   (Start an `## unreleased` section at the top for
