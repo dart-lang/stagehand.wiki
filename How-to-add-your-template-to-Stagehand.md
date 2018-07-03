@@ -32,7 +32,7 @@ Import its main generator file, and add an instance of its generator to the `gen
 # Run the Grind.build() to compress your template into the generator
 
 From within your stagehand directory:<br>
-    `dart tool/grind.dart build`
+    `pub run build_runner build `
 
 # Test your template
 
