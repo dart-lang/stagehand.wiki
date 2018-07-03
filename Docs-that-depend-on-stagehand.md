@@ -26,7 +26,6 @@ Notes about template name changes:
 These pages either show the New Project screen or otherwise depend on one of the strings associated with each template. Make sure these pages are updated whenever you add or remove a template, or change a template's name or description.
 
 * https://webdev.dartlang.org/guides/get-started
-* http://stagehand.pub/ (auto-generated via gh-pages, but you still need to publish it)
 * https://github.com/google/stagehand/blob/master/README.md (publishing it updates
   https://pub.dartlang.org/packages/stagehand).
 * https://codelabs.developers.google.com/codelabs/your-first-angulardart-web-app (generated from a doc)
