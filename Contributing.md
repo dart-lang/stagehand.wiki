@@ -9,7 +9,7 @@ Before you start working on a larger contribution, you should get in touch with 
 
 If you make changes to template files ensure that you recompress the template by running:
 ```
-dart tool/grind.dart build
+pub run build_runner build
 ```
 
 ### Run tests
