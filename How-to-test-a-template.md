@@ -28,6 +28,6 @@ The console should show setup and execution instructions. Try them out.
 If you didn't get the files you expected, make sure you did the following:
 
 * Used `git branch` to go to the stagehand branch with your changes.
-* Ran `dart tool/grind.dart build` if you changed any of the templates.
+* Ran `pub run build_runner build` if you changed any of the templates.
 * Ran `pub global activate` correctly. If you're in the root of your stagehand clone, use this:<br>
     `pub global activate --source path .`
