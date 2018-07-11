@@ -9,12 +9,11 @@ We try not to have too many templates. If we add one, we might want to delete on
     cd stagehand
 
 # Create your generator and _data files
-* Copy and rename the files most like your app in lib/generators, (e.g. web-simple for a web app)
-    * both the main generator file and its *_data counterpart
-    * a name like "my-new-app", see the console_full.dart for an example of where the name goes
-* Update the info in the main generator file to match your app
+* Choose a name for your template, following conventions set by existing generators (e.g. web-something)
+* Create a copy of the file that's closest to your template type in lib/src/generators (e.g. copy web_simple.dart to web_something.dart)
+* Update the info in the main generator file to match your template
 
-# Create a directory for your app in /templates, add your files there
+# Create a directory for your template in /templates, and add your files there
 * Remove all /packages entries
 * Replace all instances of your project’s name with {{projectName}}
 * Update pubspec.yaml with entries like:
