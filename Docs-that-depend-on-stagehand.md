@@ -11,7 +11,7 @@ The following pages contain code/screenshots/descriptions that might need update
 | console-full           | https://www.dartlang.org/tutorials/dart-vm/get-started |
 | package-simple         | _None_         |
 | server-shelf           | _None_         |
-| web-angular            | https://webdev.dartlang.org/guides/get-started<br>[AngularDart codelab](https://codelabs.developers.google.com/codelabs/your-first-angulardart-web-app) (and [code](https://github.com/dart-lang/io_2017_components_codelab))<br>[AngularDart + Firebase codelab](https://codelabs.developers.google.com/codelabs/angulardart-firebase-web-app) (and [code](https://github.com/Janamou/firebase-counter-steps))<br>[Matan's Medium post](https://medium.com/@matanlurey/lazy-loading-with-angular-dart-14f58004f988) (already out of sync as of 1/19/2017) |
+| web-angular            | https://webdev.dartlang.org/guides/get-started<br>https://webdev.dartlang.org/guides/debugging<br>[AngularDart codelab](https://codelabs.developers.google.com/codelabs/your-first-angulardart-web-app) (and [code](https://github.com/dart-lang/io_2017_components_codelab))<br>[AngularDart + Firebase codelab](https://codelabs.developers.google.com/codelabs/angulardart-firebase-web-app) (and [code](https://github.com/Janamou/firebase-counter-steps))<br>[Matan's Medium post](https://medium.com/@matanlurey/lazy-loading-with-angular-dart-14f58004f988) (already out of sync as of 1/19/2017) |
 | web-simple             | https://www.dartlang.org/tutorials/libraries/shared-pkgs |
 | web-stagexl            | _None_ |
 
