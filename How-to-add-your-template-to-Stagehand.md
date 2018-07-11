@@ -9,7 +9,7 @@ We try not to have too many templates. If we add one, we might want to delete on
     cd stagehand
 
 # Create your generator and _data files
-* Copy and rename the files most like your app in lib/generators, (e.g. web_polymer for a web app)
+* Copy and rename the files most like your app in lib/generators, (e.g. web-simple for a web app)
     * both the main generator file and its *_data counterpart
     * a name like "my-new-app", see the console_full.dart for an example of where the name goes
 * Update the info in the main generator file to match your app
