@@ -1,8 +1,8 @@
 When pushing a new version:
 
-- Ensure `README.md` is up to date (are all the templates listed?).
-- Rev the version in `pubspec.yaml`.
-- Make sure `CHANGELOG.md` is up-to-date.
+- Ensure [README.md](https://github.com/dart-lang/stagehand/blob/master/README.md) is up to date (are all the templates listed?).
+- Rev the version in [pubspec.yaml](https://github.com/dart-lang/stagehand/blob/master/pubspec.yaml).
+- Make sure [CHANGELOG.md](https://github.com/dart-lang/stagehand/blob/master/CHANGELOG.md) is up-to-date.
 - Commit to GitHub.
 - Sync locally: `git checkout master; git pull`
 - Push to pub (`pub publish`; Devon, Seth, or Kathy can grant permission).
