@@ -2,7 +2,6 @@ Welcome to the stagehand wiki!
 
 For contributors:
 
-- [Contributing](Contributing)
 - [How to add your template to Stagehand](How-to-add-your-template-to-Stagehand)
 
 For tool developers:
