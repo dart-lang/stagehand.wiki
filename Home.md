@@ -10,7 +10,7 @@ For tool developers:
 For owners:
 
 - [Accepting contributions](Accepting-contributions)
-- [Pushing a new version](https://github.com/google/stagehand/wiki/Pushing-a-new-version)
+- [Pushing a new version](Pushing-a-new-version)
 
 More info:
 
