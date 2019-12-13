@@ -7,10 +7,10 @@ When pushing a new version:
 - Sync locally: `git checkout master; git pull`
 - Push to pub (`pub publish`; Devon, Seth, or Kathy can grant permission).
 - Create a new GitHub release.
-  - Go to https://github.com/google/stagehand/releases.
+  - Go to https://github.com/dart-lang/stagehand/releases.
   - Click **Draft a new release**.
   - Set both the tag version and the release title to v3.X.Y (where 3.X.Y is the new version #).
-  - Describe the release (just copy from [CHANGELOG.md](https://raw.githubusercontent.com/google/stagehand/master/CHANGELOG.md)).
+  - Describe the release (just copy from [CHANGELOG.md](https://raw.githubusercontent.com/dart-lang/stagehand/master/CHANGELOG.md)).
   - Click **Publish release**.
 
 **Version note:** This package has been stable since 0.2.0. The 1.0.0 version is compatible with 0.2.0.
