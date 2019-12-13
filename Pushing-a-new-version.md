@@ -18,4 +18,4 @@ When pushing a new version:
 ## Notify authors
 
 If any templates, template names, or template descriptions have changed, notify the authors of
-[pages that depend on templates](https://github.com/google/stagehand/wiki/Docs-that-depend-on-stagehand).
+[pages that depend on templates](https://github.com/dart-lang/stagehand/wiki/Docs-that-depend-on-stagehand).
