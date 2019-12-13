@@ -8,11 +8,11 @@ The following pages contain code/screenshots/descriptions that might need update
 
 | Template               | Dependent page |
 | ---------------------- | -------------- |
-| console-full           | https://www.dartlang.org/tutorials/dart-vm/get-started |
+| console-full           | https://dart.dev/tutorials/server/get-started<br>https://www.dartlang.org/tutorials/dart-vm/get-started |
 | package-simple         | _None_         |
 | server-shelf           | _None_         |
-| web-angular            | https://webdev.dartlang.org/guides/get-started<br>https://webdev.dartlang.org/guides/debugging<br>[AngularDart codelab](https://codelabs.developers.google.com/codelabs/your-first-angulardart-web-app) (and [code](https://github.com/dart-lang/io_2017_components_codelab))<br>[AngularDart + Firebase codelab](https://codelabs.developers.google.com/codelabs/angulardart-firebase-web-app) (and [code](https://github.com/Janamou/firebase-counter-steps))<br>[Matan's Medium post](https://medium.com/@matanlurey/lazy-loading-with-angular-dart-14f58004f988) (already out of sync as of 1/19/2017) |
-| web-simple             | https://www.dartlang.org/tutorials/libraries/shared-pkgs |
+| web-angular            | https://dart.dev/web/debugging |
+| web-simple             | https://dart.dev/tutorials/web/get-started |
 | web-stagexl            | _None_ |
 
 Notes about template name changes:
@@ -23,10 +23,8 @@ Notes about template name changes:
 
 ## Pages that depend on the list of templates
 
-These pages either show the New Project screen or otherwise depend on one of the strings associated with each template. Make sure these pages are updated whenever you add or remove a template, or change a template's name or description.
+These pages show the New Project screen, link to a template, or otherwise depend on one of the strings associated with each template. Make sure these pages are updated whenever you add or remove a template, or change a template's name or description.
 
-* https://webdev.dartlang.org/guides/get-started
+* https://dart.dev/tutorials/server/cmdline
 * https://github.com/google/stagehand/blob/master/README.md (publishing it updates
   https://pub.dartlang.org/packages/stagehand).
-* https://codelabs.developers.google.com/codelabs/your-first-angulardart-web-app (generated from a doc)
-* https://codelabs.developers.google.com/codelabs/angulardart-firebase-web-app (generated from a doc)
